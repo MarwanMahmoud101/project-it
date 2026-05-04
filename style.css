@@ -1,0 +1,141 @@
+*{
+  margin: 0;
+  padding: 0;
+direction: rtl;
+font-family: "Noto Sans Arabic", sans-serif;
+}
+body{
+  background-image: linear-gradient(#000,#3b1306);
+  min-height: 100vh;
+  width: 100%;
+  background-repeat: no-repeat;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:  30px;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.container-header{
+  color: white;
+  padding: 50px;
+  height: 100px;
+text-align  : center;
+  font-size: large; 
+   background-image: url(lib.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+  position: relative;
+  
+}
+.container-header h1{
+  font-size: 4em;
+  margin-bottom: 10px;
+}
+.container {
+  color: white;
+font-size: larger;
+padding-left: 20px;
+    padding-right: 10px;
+}
+
+/*.item{
+  background-color: #000;
+  color: white;
+  align-items: center;
+  justify-items: center;
+font-size: larger;
+height: 1px;
+padding: 50px;
+border-style: outset;
+border-color: beige;
+border-width: thin;
+
+*/
+#gol{
+  color: white;
+font-size: xx-large;
+padding: 10px;
+padding-bottom: 0px;
+}
+.goal{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.item1a{
+height: fit-content;
+width: fit-content;
+background-color: rgba(77, 45, 27, 0.555);
+border-style: ridge;
+border-color: #3b1306;
+border-radius: 20px;
+display: flex;
+align-items: center;
+justify-content: flex-end;
+gap: 5555 px;
+transition-duration: 0.4s;
+}
+.item1a:hover{
+  background: rgba(73, 57, 48, 0.555);
+}
+.itemlogo{
+   width: 60px; /* Adjust based on your icon size */
+  height: 60px;
+  background-color: #812b0e; /* Orange background */
+  border-radius: 50%; /* Makes the container circular */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text p{
+font-size: larger;
+color: rgb(235, 201, 129);
+margin: 3px;
+}
+.text h2{
+  color: rgb(235, 201, 129);
+}
+img{
+  width: 80%;
+  height: 80%;
+}
+
+.links{
+  display: flex;
+width: 100%;
+height: 100%;
+}
+.links a{
+  margin: 50px;
+  display: flex;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #812b0e; 
+ justify-content: center;
+  align-items: center;
+  transition-duration: 0.4s;
+}
+.links a:link, a:visited {
+    color: black;
+}
+.links a:hover{
+  width: 140px;
+  height: 140px;
+  background-color: rgba(73, 57, 48, 0.555);
+}
+footer{
+    background:#ac7105;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
